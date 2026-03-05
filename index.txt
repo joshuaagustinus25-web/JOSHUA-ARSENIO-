@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu Cafe</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+<h1>Menu Cafe</h1>
+<p>Daftar Makanan dan Minuman</p>
+</header>
+
+<div class="container">
+
+<h2>Menu</h2>
+
+<div class="menu">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349" alt="Burger">
+<h3>Burger</h3>
+<p class="price">Rp 25.000</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" alt="Nasi Goreng">
+<h3>Nasi Goreng</h3>
+<p class="price">Rp 20.000</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1498804103079-a6351b050096" alt="Kopi">
+<h3>Kopi Latte</h3>
+<p class="price">Rp 18.000</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1497534446932-c925b458314e" alt="Milkshake">
+<h3>Milkshake</h3>
+<p class="price">Rp 15.000</p>
+</div>
+
+</div>
+
+<h2>Jam Buka</h2>
+<p>Senin - Minggu : 09.00 - 22.00</p>
+
+</div>
+
+<footer>
+<p>© 2026 Website Menu Cafe</p>
+</footer>
+
+</body>
+</html>
